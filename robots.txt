@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://98-anas.github.io/sitemap.xml
